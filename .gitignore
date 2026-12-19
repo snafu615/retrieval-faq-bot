@@ -1,0 +1,21 @@
+# Runtime / environment artifacts are never committed.
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+dist/
+*.egg-info/
+
+# Large data, weights and experiment outputs are regenerated or obtained separately.
+data/
+models/
+results/
+
+# Local editor / OS residue
+.DS_Store
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

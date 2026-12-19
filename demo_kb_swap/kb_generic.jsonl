@@ -1,0 +1,6 @@
+{"faq_id": "g-001", "category": "aftersales", "question": "你好", "answer": "您好", "retrieval_text": "您好", "source": "ECD/train-filler", "source_id": "filler-001"}
+{"faq_id": "g-002", "category": "aftersales", "question": "好的", "answer": "好 的 呢", "retrieval_text": "好 的 呢", "source": "ECD/train-filler", "source_id": "filler-002"}
+{"faq_id": "g-003", "category": "aftersales", "question": "嗯", "answer": "嗯 嗯 亲", "retrieval_text": "嗯 嗯 亲", "source": "ECD/train-filler", "source_id": "filler-003"}
+{"faq_id": "g-004", "category": "aftersales", "question": "谢谢", "answer": "不 客气 哦", "retrieval_text": "不 客气 哦", "source": "ECD/train-filler", "source_id": "filler-004"}
+{"faq_id": "g-005", "category": "order", "question": "地址", "answer": "亲请 核对 一下 收货 地址 哦", "retrieval_text": "亲请 核对 一下 收货 地址 哦", "source": "ECD/train-filler", "source_id": "filler-005"}
+{"faq_id": "g-006", "category": "aftersales", "question": "在吗", "answer": "嗯 嗯 好 的", "retrieval_text": "嗯 嗯 好 的", "source": "ECD/train-filler", "source_id": "filler-006"}

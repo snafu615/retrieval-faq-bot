@@ -1,0 +1,29 @@
+{"eval_id": "eval-001", "question": "我上午十点付款，今天能发货吗", "kind": "answerable", "expect_faq_id": "faq-001", "expect_category": "shipping", "note": "Dispatch cutoff question; faq-001 states the 15:30 cutoff explicitly."}
+{"eval_id": "eval-002", "question": "买多少钱才包邮", "kind": "answerable", "expect_faq_id": "faq-002", "expect_category": "shipping", "note": "Free-shipping threshold; only faq-002 gives order-value thresholds."}
+{"eval_id": "eval-003", "question": "发货以后一般几天能到", "kind": "answerable", "expect_faq_id": "faq-004", "expect_category": "shipping", "note": "Transit time after dispatch; faq-004 gives the regional day ranges."}
+{"eval_id": "eval-004", "question": "默认发什么快递，可以指定顺丰吗", "kind": "answerable", "expect_faq_id": "faq-005", "expect_category": "shipping", "note": "Carrier list plus the SF Express surcharge rule answered by faq-005."}
+{"eval_id": "eval-005", "question": "你们从哪里发货", "kind": "answerable", "expect_faq_id": "faq-007", "expect_category": "shipping", "note": "Origin warehouse; faq-007 names Jiaxing, Zhejiang."}
+{"eval_id": "eval-006", "question": "收到货不喜欢可以退货吗", "kind": "answerable", "expect_faq_id": "faq-008", "expect_category": "returns", "note": "Seven-day no-reason policy; faq-008 has the conditions and freight rule."}
+{"eval_id": "eval-007", "question": "退货的快递里需要放什么", "kind": "answerable", "expect_faq_id": "faq-009", "expect_category": "returns", "note": "Return-package note requirement; faq-009 lists ID, phone and reason."}
+{"eval_id": "eval-008", "question": "退货的邮费谁出", "kind": "answerable", "expect_faq_id": "faq-012", "expect_category": "returns", "note": "Return freight; faq-012 describes insurance, advance payment and the 30 CNY invoice rule."}
+{"eval_id": "eval-009", "question": "退款是怎么走的", "kind": "answerable", "expect_faq_id": "faq-014", "expect_category": "refunds", "note": "Refund sequence; faq-014 describes buyer return then seller refund."}
+{"eval_id": "eval-010", "question": "申请了退款结果又给我送货了怎么办", "kind": "answerable", "expect_faq_id": "faq-015", "expect_category": "refunds", "note": "Parcel arriving after a refund request; faq-015 answers with refusal of delivery."}
+{"eval_id": "eval-011", "question": "等不及了可以申请退款吗", "kind": "answerable", "expect_faq_id": "faq-016", "expect_category": "refunds", "note": "Impatient buyer; faq-016 offers the refund route."}
+{"eval_id": "eval-012", "question": "生产日期是什么时候的", "kind": "answerable", "expect_faq_id": "faq-019", "expect_category": "product", "note": "Production-date question answered by faq-019."}
+{"eval_id": "eval-013", "question": "一个多少克，是真空包装吗", "kind": "answerable", "expect_faq_id": "faq-020", "expect_category": "product", "note": "Unit weight and packaging; faq-020 states 140 g and vacuum packing."}
+{"eval_id": "eval-014", "question": "这几款湿巾有什么区别", "kind": "answerable", "expect_faq_id": "faq-021", "expect_category": "product", "note": "Variant comparison answered by faq-021 with material differences."}
+{"eval_id": "eval-015", "question": "尺码要怎么选", "kind": "answerable", "expect_faq_id": "faq-022", "expect_category": "product", "note": "Sizing guidance; faq-022 maps height to size."}
+{"eval_id": "eval-016", "question": "买二送一是怎么算的", "kind": "answerable", "expect_faq_id": "faq-023", "expect_category": "product", "note": "Promotion mechanics; faq-023 explains the two cases and default shipment."}
+{"eval_id": "eval-017", "question": "可以用信用卡或者花呗付款吗", "kind": "answerable", "expect_faq_id": "faq-024", "expect_category": "payment", "note": "Payment methods; faq-024 answers directly."}
+{"eval_id": "eval-018", "question": "下单以后多久发货", "kind": "answerable", "expect_faq_id": "faq-027", "expect_category": "order", "note": "Dispatch window tied to payment order, answered by faq-027."}
+{"eval_id": "eval-019", "question": "已经发货了还能改地址吗", "kind": "answerable", "expect_faq_id": "faq-028", "expect_category": "order", "note": "Post-dispatch address change; faq-028 says it is impossible."}
+{"eval_id": "eval-020", "question": "发货了但是物流一直没有更新", "kind": "answerable", "expect_faq_id": "faq-029", "expect_category": "order", "note": "Stale tracking; faq-029 explains packing backlog and when to recheck."}
+{"eval_id": "eval-021", "question": "收到的东西发错了怎么办", "kind": "answerable", "expect_faq_id": "faq-030", "expect_category": "aftersales", "note": "Wrong-item handling answered by faq-030."}
+{"eval_id": "eval-022", "question": "快递丢件了怎么处理", "kind": "answerable", "expect_faq_id": "faq-031", "expect_category": "aftersales", "note": "Lost parcel; faq-031 promises a replacement."}
+{"eval_id": "eval-023", "question": "可以开发票吗", "kind": "answerable", "expect_faq_id": "faq-034", "expect_category": "aftersales", "note": "Invoice request; faq-034 gives the timing and separate posting rule."}
+{"eval_id": "eval-024", "question": "优惠券一个月能领几次", "kind": "answerable", "expect_faq_id": "faq-036", "expect_category": "promotion", "note": "Coupon claim limit answered by faq-036."}
+{"eval_id": "eval-025", "question": "你们还招客服吗", "kind": "no_answer", "expect_faq_id": null, "expect_category": null, "note": "Out of domain; no KB entry mentions recruitment, so the fallback must fire."}
+{"eval_id": "eval-026", "question": "今天天气怎么样", "kind": "no_answer", "expect_faq_id": null, "expect_category": null, "note": "Small talk with no KB coverage; tests that short greetings do not retrieve an FAQ."}
+{"eval_id": "eval-027", "question": "帮我写一首关于春天的诗", "kind": "no_answer", "expect_faq_id": null, "expect_category": null, "note": "Generation request, not a retrieval request."}
+{"eval_id": "eval-028", "question": "你们线下门店在哪里", "kind": "no_answer", "expect_faq_id": null, "expect_category": null, "note": "The KB only covers online-store operations; physical-store location is uncovered."}
+{"eval_id": "eval-029", "question": "这款手机支持5G吗", "kind": "no_answer", "expect_faq_id": null, "expect_category": null, "note": "Product class absent from the KB; must not be answered with an unrelated policy."}
